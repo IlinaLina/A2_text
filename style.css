@@ -1,7 +1,7 @@
 * { box-sizing: border-box; margin: 0; padding: 0; }
 
 body {
-  font-family: 'PT Serif', 'Georgia', 'Times New Roman', serif;
+  font-family: 'Georgia', 'Times New Roman', serif;
   background: #f7f4ef;
   color: #2c2c2c;
   line-height: 1.7;
@@ -113,4 +113,5 @@ h2 {
   transform: translateX(-50%);
   font-size: 0.9em;
   color: #2c2c2c;
+  line-height: 1;
 }
