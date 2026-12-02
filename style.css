@@ -1,7 +1,7 @@
 * { box-sizing: border-box; margin: 0; padding: 0; }
 
 body {
-  font-family: 'PT Serif', 'Georgia', 'Times New Roman', serif;
+  font-family: 'Georgia', 'Times New Roman', serif;
   background: #f7f4ef;
   color: #2c2c2c;
   line-height: 1.7;
@@ -37,9 +37,13 @@ h1 { font-size: 32px; margin-bottom: 28px; color: #1a1a1a; }
   font-size: 18px;
 }
 
+.quiz {
+  margin-top: 40px;
+}
+
 h2 {
   font-size: 22px;
-  margin: 36px 0 20px;
+  margin: 0 0 20px;
   border-top: 2px solid #eee;
   padding-top: 28px;
 }
@@ -94,4 +98,19 @@ h2 {
   font-weight: 600;
   margin-top: 20px;
   min-height: 26px;
+}
+
+.stress {
+  position: relative;
+  display: inline-block;
+}
+
+.stress::before {
+  content: "´";
+  position: absolute;
+  top: -0.85em;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 0.9em;
+  color: #2c2c2c;
 }
