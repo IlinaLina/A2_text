@@ -108,10 +108,10 @@ h2 {
 .stress::before {
   content: "´";
   position: absolute;
-  top: -0.85em;
+  top: 0.1em;
   left: 50%;
-  transform: translateX(-50%);
-  font-size: 0.9em;
+  transform: translateX(-50%) translateY(-100%);
+  font-size: 1.1em;
   color: #2c2c2c;
-  line-height: 1;
+  line-height: 0;
 }
